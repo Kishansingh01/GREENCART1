@@ -1,0 +1,12 @@
+node_modules
+.env
+
+# PS C:\Users\desktop> docker run -d -p 6379:6379 redis   // Command to run docker redis
+# c84bd018e802ef5c3743a5cccca78d14b99aee6ac26c78a6972caf5d22ec4e8a
+
+# PS C:\Users\desktop> docker exec -it c84bd018e802 redis-cli flushall
+# OK      // Command to clear redis.
+
+# 👉 docker-compose up = build (if needed) + download + create + run
+
+# Kafka usage
